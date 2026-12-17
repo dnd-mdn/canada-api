@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.2.1 - 2026-12-17
+
+- Updated webpack to 5.113.0 and webpack-cli to 7.3.1.
+- Updated `fast-uri` (transitive dev dependency) to 3.1.9 to resolve security advisories.
+- README improvements.
+
 ## 5.2.0 - 2026-11-10
 
 - `meta()` no longer rejects the whole response when `gcAltLanguagePeer` cannot be normalized; the raw value is kept and `peer` is omitted.

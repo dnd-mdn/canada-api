@@ -9,7 +9,7 @@ Cross platform API for fetching public data from [canada.ca](https://www.canada.
 ## Browser
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/canada-api@5.2.0/dist/ca.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canada-api@5.2.1/dist/ca.js"></script>
 ```
 
 ### Install
@@ -158,7 +158,7 @@ API multiplateforme pour récupérer des données publiques de [canada.ca](https
 ## Navigateur
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/canada-api@5.2.0/dist/ca.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canada-api@5.2.1/dist/ca.js"></script>
 ```
 
 ### Installation
